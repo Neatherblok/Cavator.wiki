@@ -7,3 +7,6 @@ Ontwerp Proces
 [[/images/IMG-20181205-WA0005.jpg|ALT TEXT]]
 [[/images/IMG-20181205-WA0006.jpg|ALT TEXT]]
 [[/images/IMG-20181205-WA0007.jpg|ALT TEXT]]
+[[/images/Cavator_game_screen_concept.jpg|ALT TEXT]]
+[[/images/Cavator_logo.png|ALT TEXT]]
+[[/images/Cavator_tijdvakken_selectie_scherm.jpg|ALT TEXT]]
