@@ -6,11 +6,9 @@ Our first UML Diagram:
 
 
 
-
 After some coding, we had our first changes. Which needed to be add to our initial plan:
 
 [[/images/UML Diagram Cavator update 1.jpg|Second UML Diagram]]
-
 
 
 
